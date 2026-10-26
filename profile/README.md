@@ -38,7 +38,7 @@ Distilled from production experience managing tens of thousands of server instan
 - **[vtx](https://github.com/0-5788719150923125/vtx)** - a declarative, Dockerized platform for training small models across architectures, distributed over Petals and Hivemind.
 - **[cv](https://ryan.src.eco)** *(private)* - a data-driven resume owned end to end, one YAML file in and one static page out.
 - **monotone** *(private)* - a harmonic CRPG in Godot: tactical battles fought on ground that is a pure function of the music and the turn counter, so the game can show you next turn's terrain before it arrives. Around 17,000 lines of GDScript.
-- **rift** *(private)* - a workshop for books: one directory per book, holding the manuscript, its metadata, and the built PDF, EPUB and cover.
+- **rift** *(private)* - a workshop for book, essays, homework and otherwise: one directory per project, holding the text, its metadata, and tooling to build the PDF, EPUB, DOCX, cover art, etc.
 
 ---
 
