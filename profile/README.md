@@ -32,8 +32,8 @@ Distilled from production experience managing tens of thousands of server instan
 
 ## also here
 
-- **[nutube](https://github.com/0-5788719150923125/praxis/tree/main/axis/nutube)** - a video client for Android whose recommendation algorithm runs on the device. Every card names the reason it surfaced.
-- **[src.eco](https://src.eco)** - a peer-to-peer communications platform and AI sandbox, live since 2020.
+- **[src.eco](https://src.eco)** - a peer-to-peer communications platform, AI sandbox and streaming radio service, live since 2020.
+- **[nutube](https://github.com/0-5788719150923125/nutube)** - a video client for Android whose recommendation algorithm runs on the device. Every card names the reason it surfaced.
 - **[ode](https://github.com/0-5788719150923125/ode)** - language models from scratch in JavaScript. Transformers, RNNs and state-space models, with hand-rolled optimizers, samplers and tokenizers.
 - **[vtx](https://github.com/0-5788719150923125/vtx)** - a declarative, Dockerized platform for training small models across architectures, distributed over Petals and Hivemind.
 - **[cv](https://ryan.src.eco)** *(private)* - a data-driven resume owned end to end, one YAML file in and one static page out.
