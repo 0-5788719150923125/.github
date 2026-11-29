@@ -2,7 +2,7 @@ Independent AI research and sustainable infrastructure. From the kernel to the d
 
 ## praxis
 
-**[repository](https://github.com/0-5788719150923125/praxis)** · **[live demo](https://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
+**[repository](https://github.com/0-5788719150923125/praxis)** · **[live demo](http://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
 
 A language-model research framework, written from scratch. More than fifty pluggable registries - attention, routing, memory, embeddings, losses, optimizers - so nearly every component swaps by CLI flag, and a new architecture is a configuration rather than a rewrite. Implements dozens of recent papers alongside original ones, and its checkpoints drop into HuggingFace unmodified.
 
