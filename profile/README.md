@@ -2,7 +2,7 @@ Independent AI research and sustainable infrastructure. From the kernel to the d
 
 ## praxis
 
-**[repository](https://github.com/0-5788719150923125/praxis)** · **[live demo](http://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
+**[repository](https://github.com/0-5788719150923125/praxis)** · **[live demo](https://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
 
 A language-model research framework, written from scratch. More than fifty pluggable registries - attention, routing, memory, embeddings, losses, optimizers - so nearly every component swaps by CLI flag, and a new architecture is a configuration rather than a rewrite. Implements dozens of recent papers alongside original ones, and its checkpoints drop into HuggingFace unmodified.
 
@@ -34,8 +34,6 @@ Distilled from production experience managing tens of thousands of server instan
 
 - **[src.eco](https://src.eco)** - a peer-to-peer communications platform, AI sandbox and streaming radio service, live since 2020.
 - **[nutube](https://github.com/0-5788719150923125/nutube)** - a video client for Android whose recommendation algorithm runs on the device. Every card names the reason it surfaced.
-- **[ode](https://github.com/0-5788719150923125/ode)** - language models from scratch in JavaScript. Transformers, RNNs and state-space models, with hand-rolled optimizers, samplers and tokenizers.
-- **[vtx](https://github.com/0-5788719150923125/vtx)** - a declarative, Dockerized platform for training small models across architectures, distributed over Petals and Hivemind.
 - **[cv](https://ryan.src.eco)** *(private)* - a data-driven resume owned end to end, one YAML file in and one static page out.
 - **monotone** *(private)* - a harmonic CRPG in Godot: tactical battles fought on ground that is a pure function of the music and the turn counter, so the game can show you next turn's terrain before it arrives. Around 17,000 lines of GDScript.
 - **rift** *(private)* - a workshop for book, essays, homework and otherwise: one directory per project, holding the text, its metadata, and tooling to build the PDF, EPUB, DOCX, cover art, etc.
