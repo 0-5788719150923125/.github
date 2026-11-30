@@ -2,7 +2,7 @@ Independent AI research and sustainable infrastructure. From the kernel to the d
 
 ## praxis
 
-**[repository](https://github.com/0-5788719150923125/praxis)** · **[live demo](https://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
+**[code](https://github.com/0-5788719150923125/praxis)** · **[live demo](https://alpha.src.eco)** · **[static demo](https://arc.src.eco)**
 
 A language-model research framework, written from scratch. More than fifty pluggable registries - attention, routing, memory, embeddings, losses, optimizers - so nearly every component swaps by CLI flag, and a new architecture is a configuration rather than a rewrite. Implements dozens of recent papers alongside original ones, and its checkpoints drop into HuggingFace unmodified.
 
@@ -12,7 +12,7 @@ Around 140,000 lines of Python, near-daily since August 2024. Ships the dashboar
 
 ## ghost notes
 
-**[repository](https://github.com/0-5788719150923125/ghost-notes)** · **[watch](https://youtu.be/-b2M7VSYIFU)**
+**[code](https://github.com/0-5788719150923125/ghost-notes)** · **[watch](https://youtu.be/-b2M7VSYIFU)**
 
 An audiovisual framework in Godot, shaped as a notes app where a note becomes whatever is attached to it. With a song it is a spectral visualizer, procedural and deterministic, seeded by the audio's own fingerprint so the same song always draws the same show - with no generative model in the render path. With a script it is a reading, in a voice synthesized from first principles or by a small local neural one. With a brief it is a tarot episode made by AI agents, and with a clip it is a chroma-key effects editor. Any show exports to video. On a phone, it is a notes app and nothing more.
 
@@ -22,7 +22,7 @@ Around 160,000 lines of GDScript, shaders and Python, built from registries the 
 
 ## platformer
 
-**[repository](https://github.com/0-5788719150923125/platformer)**
+**[code](https://github.com/0-5788719150923125/platformer)**
 
 A Terraform framework for multi-account, multi-region infrastructure. Services enable declaratively through composable YAML state fragments, and consumer modules declare what they need while a root orchestrator wires the providers - dependency inversion, in HCL. Around 20,000 lines across 27 modules, with a native test suite and its own generated docs.
 
@@ -32,7 +32,7 @@ Distilled from production experience managing tens of thousands of server instan
 
 ## also here
 
-- **[src.eco](https://src.eco)** - a peer-to-peer communications platform, AI sandbox and streaming radio service, live since 2020.
+- **[src.eco](https://src.eco)** *([code](https://github.com/0-5788719150923125/src))* - a peer-to-peer communications platform, AI sandbox and streaming radio service, live since 2020. Its browser extensions for Chrome and Firefox carry the terminal and its in-browser language model to every text field.
 - **[nutube](https://github.com/0-5788719150923125/nutube)** - a video client for Android whose recommendation algorithm runs on the device. Every card names the reason it surfaced.
 - **[cv](https://ryan.src.eco)** *(private)* - a data-driven resume owned end to end, one YAML file in and one static page out.
 - **monotone** *(private)* - a harmonic CRPG in Godot: tactical battles fought on ground that is a pure function of the music and the turn counter, so the game can show you next turn's terrain before it arrives. Around 17,000 lines of GDScript.
