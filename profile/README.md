@@ -37,6 +37,7 @@ Distilled from production experience managing tens of thousands of server instan
 - **[cv](https://ryan.src.eco)** *(private)* - a data-driven resume owned end to end, one YAML file in and one static page out.
 - **monotone** *(private)* - a harmonic CRPG in Godot: tactical battles fought on ground that is a pure function of the music and the turn counter, so the game can show you next turn's terrain before it arrives. Around 17,000 lines of GDScript.
 - **rift** *(private)* - a workshop for book, essays, homework and otherwise: one directory per project, holding the text, its metadata, and tooling to build the PDF, EPUB, DOCX, cover art, etc.
+- **jobs** *(private)* - fire your IT department. I'll do it for free.
 
 ---
 
